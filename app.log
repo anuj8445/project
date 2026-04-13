@@ -1,0 +1,6 @@
+2026-04-13 11:20:56,072 - WARNING - app - Invalid email attempt
+2026-04-13 11:20:56,072 - WARNING - app - Wrong password attempt
+2026-04-13 11:20:56,072 - INFO - app - User logged in successfully
+2026-04-13 11:22:52,920 - WARNING - app - Invalid email attempt
+2026-04-13 11:22:52,921 - WARNING - app - Wrong password attempt
+2026-04-13 11:22:52,921 - INFO - app - User logged in successfully
